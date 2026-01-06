@@ -4,7 +4,7 @@
 |--------------|-------|-------|----------------|---------------|--------|-------|
 
 <!-- A. User Authentication & Account -->
-| TC-ECOM-001 | Register with valid credentials | 1. Go to registration page 2. Enter valid info 3. Submit | User account is created successfully | | Not Run | auth, qa |
+| TC-ECOM-001 | Register with valid credentials | 1. Go to registration page 2. Enter valid info 3. Submit | User account is created successfully |Account has been created successfuly | Pass | auth, qa |
 | TC-ECOM-002 | Register with existing email | 1. Go to registration page 2. Enter existing email 3. Submit | Error message displayed: “Email already exists” | | Not Run | auth, qa |
 | TC-ECOM-003 | Login with valid credentials | 1. Go to login page 2. Enter valid email/password 3. Submit | User logged in successfully | | Not Run | auth, qa |
 | TC-ECOM-004 | Login with invalid credentials | 1. Go to login page 2. Enter invalid email/password 3. Submit | Error message displayed: “Invalid credentials” | | Not Run | auth, qa |
