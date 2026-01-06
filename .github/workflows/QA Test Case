@@ -1,0 +1,48 @@
+# QA Test Case
+
+| Test Case ID | Title | Steps | Expected Result | Actual Result | Status | Label |
+|--------------|-------|-------|----------------|---------------|--------|-------|
+
+<!-- A. User Authentication & Account -->
+| TC-ECOM-001 | Register with valid credentials | 1. Go to registration page 2. Enter valid info 3. Submit | User account is created successfully | | Not Run | auth, qa |
+| TC-ECOM-002 | Register with existing email | 1. Go to registration page 2. Enter existing email 3. Submit | Error message displayed: “Email already exists” | | Not Run | auth, qa |
+| TC-ECOM-003 | Login with valid credentials | 1. Go to login page 2. Enter valid email/password 3. Submit | User logged in successfully | | Not Run | auth, qa |
+| TC-ECOM-004 | Login with invalid credentials | 1. Go to login page 2. Enter invalid email/password 3. Submit | Error message displayed: “Invalid credentials” | | Not Run | auth, qa |
+| TC-ECOM-005 | Reset password via “Forgot Password” | 1. Click “Forgot Password” 2. Enter email 3. Submit | Password reset email sent | | Not Run | auth, qa |
+| TC-ECOM-006 | Enforce password strength | 1. Enter weak password during registration 2. Submit | Error message displayed: “Password too weak” | | Not Run | auth, qa |
+| TC-ECOM-007 | Logout | 1. Click logout button | User is logged out and redirected to homepage | | Not Run | auth, qa |
+| TC-ECOM-008 | Session timeout | 1. Login 2. Stay idle for X minutes | User is logged out automatically | | Not Run | auth, qa |
+
+<!-- B. Product Search & Browse -->
+| TC-ECOM-009 | Search returns results for valid keyword | 1. Enter keyword in search 2. Submit | Matching products are displayed | | Not Run | search, qa |
+| TC-ECOM-010 | Search returns “No results” for invalid keyword | 1. Enter invalid keyword 2. Submit | Message displayed: “No products found” | | Not Run | search, qa |
+| TC-ECOM-011 | Filter by category | 1. Select a category filter | Products in selected category displayed | | Not Run | search, qa |
+| TC-ECOM-012 | Filter by price range | 1. Set price range filter | Products in selected price range displayed | | Not Run | search, qa |
+| TC-ECOM-013 | Sort by price/popularity | 1. Select sort option | Products sorted accordingly | | Not Run | search, qa |
+| TC-ECOM-014 | Open product details page | 1. Click on a product | Product detail page opens with correct info | | Not Run | search, qa |
+
+<!-- C. Product Details & Variants -->
+| TC-ECOM-015 | Verify product images load | 1. Open product page | All images load correctly | | Not Run | product, qa |
+| TC-ECOM-016 | Verify product description, price, availability | 1. Open product page | Correct description, price, stock displayed | | Not Run | product, qa |
+| TC-ECOM-017 | Select variants updates options | 1. Choose size/color variant | Price/options update correctly | | Not Run | product, qa |
+| TC-ECOM-018 | Add out-of-stock variant | 1. Select out-of-stock variant 2. Add to cart | Error or warning message displayed | | Not Run | product, qa |
+| TC-ECOM-019 | Related products display | 1. Open product page | Related products section visible with clickable products | | Not Run | product, qa |
+
+<!-- D. Shopping Cart -->
+| TC-ECOM-020 | Add product to cart | 1. Open product page 2. Click “Add to cart” | Product appears in cart with correct quantity and price | | Not Run | cart, qa |
+| TC-ECOM-021 | Quantity field accepts only numbers | 1. Enter text in quantity field 2. Update cart | Error message displayed or field restricted to numbers | | Not Run | cart, qa |
+| TC-ECOM-022 | Error on quantity exceeds stock | 1. Enter quantity > stock 2. Update cart | Error message displayed: “Quantity exceeds stock” | | Not Run | cart, qa |
+| TC-ECOM-023 | Unlimited characters in quantity | 1. Enter very long string 2. Update cart | Error handled gracefully, no crash | | Not Run | cart, qa |
+| TC-ECOM-024 | Remove item from cart | 1. Click remove on cart item | Item removed, cart updates totals | | Not Run | cart, qa |
+| TC-ECOM-025 | Rapid multiple clicks on Remove | 1. Click remove rapidly multiple times | Item removed once, no Shopify error | | Not Run | cart, qa |
+| TC-ECOM-026 | Cart updates totals on quantity change | 1. Change quantity 2. Update cart | Total price recalculates correctly | | Not Run | cart, qa |
+| TC-ECOM-027 | Cart retains items after refresh | 1. Add items 2. Refresh page | Cart still contains added items | | Not Run | cart, qa |
+
+<!-- E. Checkout & Payment -->
+| TC-ECOM-028 | Checkout page opens | 1. Go to cart 2. Click checkout | Checkout page loads | | Not Run | checkout, qa |
+| TC-ECOM-029 | Enter shipping details | 1. Fill in shipping form 2. Submit | Details accepted, proceed to payment | | Not Run | checkout, qa |
+| TC-ECOM-030 | Shipping options display | 1. Open checkout page | Correct shipping options and costs displayed | | Not Run | checkout, qa |
+| TC-ECOM-031 | Coupon codes apply | 1. Enter valid coupon 2. Apply | Discount applied correctly to total | | Not Run | checkout, qa |
+| TC-ECOM-032 | Payment methods selectable | 1. Open checkout 2. Select each payment option | Option selected and functional | | Not Run | checkout, qa |
+| TC-ECOM-033 | Order summary updates | 1. Change quantity or add coupon | Summary recalculates correctly | | Not Run | checkout, qa |
+| TC-ECOM-034 | Checkout completes successfully | 1. Enter valid payment 2. Submit | Order confirmed, success message displayed | | No
